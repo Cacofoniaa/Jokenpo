@@ -1,0 +1,87 @@
+/* Estilos gerais */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f4f8;
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.container {
+    background-color: #ffffff;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    width: 90%;
+    max-width: 500px;
+}
+
+h1 {
+    color: #4a4a4a;
+}
+
+/* Estilos dos botões de escolha */
+.choices {
+    margin: 1.5rem 0;
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.choices button {
+    font-size: 1.2rem;
+    padding: 0.8rem 1.5rem;
+    border: none;
+    border-radius: 8px;
+    background-color: #007bff;
+    color: white;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.choices button:hover {
+    background-color: #0056b3;
+    transform: translateY(-2px);
+}
+
+/* Estilos da área de resultados */
+.results {
+    margin: 2rem 0;
+    font-size: 1.1rem;
+}
+
+#result-message {
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin-top: 1rem;
+}
+
+/* Classes de cor para os resultados */
+.win {
+    color: #28a745; /* Verde */
+}
+
+.lose {
+    color: #dc3545; /* Vermelho */
+}
+
+.draw {
+    color: #6c757d; /* Cinza */
+}
+
+/* Estilos do placar */
+.score {
+    margin-top: 2rem;
+    border-top: 1px solid #eee;
+    padding-top: 1rem;
+}
+
+.score p {
+    font-size: 1.2rem;
+    margin: 0.5rem 0;
+}
